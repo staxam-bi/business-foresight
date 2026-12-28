@@ -72,5 +72,28 @@ class Package(unittest.TestCase):
         self.assertEqual(20 / 200, .1)
 
 
+    def test_family(self):
+        separate = 4 * (3 * 10 - 50)
+        merged = 4 * 3 * 10 - 50
+        self.assertEqual((separate, merged), (-80, 70))
+
+    def test_reference_and_unit(self):
+        self.assertEqual(240 / 8, 30)
+        yearly = 5 * 12
+        self.assertEqual((420 + 0) / yearly, 7)
+        self.assertGreater(8 * yearly, 420)
+
+    def test_unfinished(self):
+        self.assertEqual(10 + 4 * 6, 34)
+
+    def test_increment_guidance(self):
+        text = (ROOT / "references/increments.md").read_text(encoding="utf-8")
+        for heading in ("Quick screen", "Families", "Unfinished"):
+            self.assertIn("## " + heading, text)
+        self.assertIn("Silence is not permission", SKILL)
+        self.assertIn("neither a forecast nor a ceiling",
+                      (ROOT / "references/economics.md").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

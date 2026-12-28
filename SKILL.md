@@ -3,7 +3,7 @@ name: business-foresight
 description: Evaluate a business idea, service, product, pricing plan or strategic move before committing resources. Use for viability reviews, willingness to pay, business model comparisons, future scenarios, capacity limits and low-cost validation. Works across sectors and team sizes.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 # Business Foresight
 
@@ -15,13 +15,17 @@ Use only context explicitly provided for this decision. Never assume a particula
 
 Default to an offline assessment. If the user requests or authorizes current research, use generic public queries, exclude identifying facts, and seek permission before disclosing sensitive details. If a query could reveal the idea, work offline or request a public substitute. Prefer primary sources. Mark unverified or stale claims. Follow the host's data policies and disclose material limitations.
 
+## Depth
+
+Choose depth from what is hard to undo. Use a quick screen for a small reversible addition to an existing offer. Use the full review for a new offer, segment or price, or an addition that needs a new permission, material spend or a commitment outside normal support. A quick screen reads [increments](references/increments.md) only and escalates when it exposes one of those conditions.
+
 ## Review sequence
 
 1. State the decision, horizon and alternatives. If no idea was supplied ask for a plain-language description. Otherwise proceed with explicit unknowns. Ask only for inputs capable of changing the action. Optional private worksheet in [intake](templates/intake.md).
-2. Identify the last real incident, outcome, beneficiary, payer, budget window, approval path and unit sold. Establish which obligations and rights survive delivery. Use [buyer and evidence](references/buyer.md). Compare current workaround, doing nothing, building internally, outsourcing and the strongest acceptable alternative.
+2. Identify the last real incident, outcome, beneficiary, payer, budget window, approval path and unit sold. Establish which obligations and rights survive delivery. Before estimating revenue, name anyone who can forbid the offer and the written evidence of their position. Silence is not permission. Use [buyer and evidence](references/buyer.md). Compare current workaround, doing nothing, building internally, outsourcing and the strongest acceptable alternative.
 3. Inspect the evidence at the stage it measures. Give a source, date, scope and limitation for material facts. Separate owner claims, observations, assumptions, deductions and unresolved questions. Seek a competing explanation. Evaluate distribution, buyer behavior and a matched comparison before interpreting prices.
 4. Trace the likely change through at least two downstream effects, the scarce resource, who pays and a counterchain. Use [foresight](references/foresight.md) to stress the mechanism under opposing futures. Include the signals that would reverse your conclusion.
-5. Compare cash timing, attainable volume, unit margin and scarce capacity. Use [economics](references/economics.md). For pricing, portfolios, subscriptions, free tiers, regulated offers or platform dependencies also read [operating models](references/models.md). Quantify conditional breakpoints when inputs are missing. Show which assumption flips the recommendation.
+5. Compare cash timing, attainable volume, unit margin and scarce capacity. Use [economics](references/economics.md). For pricing, portfolios, subscriptions, free tiers, regulated offers or platform dependencies also read [operating models](references/models.md). Quantify conditional breakpoints when inputs are missing. Show which assumption flips the recommendation. Before projecting volume, look for published results of a comparable offer. For several related options or a nearly finished one read [increments](references/increments.md).
 6. Apply the decision rules below and use [validation](references/validation.md). Propose a test with a loss limit and an inconclusive branch. Only propose new ideas when relevant. Evaluate alternatives by identical criteria.
 
 ## Decision rules
@@ -30,7 +34,7 @@ Define the scope of the verdict, such as a price, segment or delivery model. App
 
 - STOP when verified constraints make this decision infeasible and no credible change within scope can fix it. A failed offer need not kill the underlying problem.
 - REFRAME when a specific change to buyer, unit, price, channel or commitment could remedy an identified failure. State the replacement test.
-- WATCH when a dated or observable external trigger must change before a useful test. Specify trigger and review point.
+- WATCH when a dated or observable external trigger must change before a useful test. Specify trigger and review point. A pending permission is WATCH only when nothing useful can be tested before the answer. Otherwise VALIDATE.
 - VALIDATE when material evidence is missing, conflicting or inconclusive. Unknown authority, permission, payment evidence, viable reach or capacity blocks a stronger verdict. No response without exposure is inconclusive.
 - BUILD CANDIDATE when independent, repeatable paid behavior supports the proposed scale, economics survive a credible downside and all critical gates for that scope are supported. Include a staged release and exit condition.
 - PILOT CANDIDATE when credible paid commitment, feasible terms and bounded delivery support a limited trial but repeatability is unresolved.
