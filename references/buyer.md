@@ -1,0 +1,26 @@
+# Buyer, evidence and distribution
+
+## Map the transaction before the spreadsheet
+For each segment record the trigger, current workflow, user, beneficiary, champion, budget holder, decision maker, veto rights, procurement calendar and responsibility for failure. Roles can overlap. Distinguish unit of need, delivery, billing, access and ongoing support. Ask what the customer did the last time, what they actually spent and what would happen if they postponed.
+
+## Evidence ledger
+Capture claim, source or observation, date, cohort, numerator, denominator, unit, period, selection bias, contrary evidence and confidence. Link primary evidence when public research is authorized. Repeated summaries of one source count once. Explain conflicts instead of selecting the most favorable number.
+
+| Observation | Supports | Still unresolved |
+|---|---|---|
+| Listings and asking prices | Alternatives and positioning | Achieved sales |
+| Visits, signups or survey interest | Discovery or stated interest | Use and authority |
+| Observed task completion | Usability under tested conditions | Return visits |
+| Independent repeat use | Ongoing utility | Payment |
+| Paid commitment or collected payment | Purchase intent or actual purchase at those terms | Repeatability |
+| Eligible renewal, reorder or independent repeat sale | Persistence in that cohort | Scaling outside it |
+
+This is a ladder of claims, not a mandatory sequence. Distinguish a nonbinding letter, refundable deposit, signed order and collected cash. Record unique organizations separately from seats and click events. Renewal denominators include only eligible buyers. For one-off offers use new independent buyers or repeat referrals where appropriate. Never infer usage from downloads.
+
+## Matched outcomes and pricing
+Hold scope, quality, setup, training, turnaround, access and change request constant. Include a realistic edge case and a second task. Predefine acceptance. Alternate test order where learning matters. Record failures, indirect labor and uncertainty. Separate observed savings from promotional claims.
+Normalize alternatives to one buyer and period. Account for minimum order, annual commitments, seat rules, bundles, delivery, onboarding, tax basis, support, renewals, discounts and switching. Public price alone measures supply. Calculate an incremental price ceiling from realized value before price minus the best feasible alternative's net value. A negative ceiling means even a zero price fails that comparison. Budget and trust can lower willingness to pay. Test at least two defensible pricing hypotheses when pricing is requested. Avoid unsupported universal discounts.
+
+## Behavior and channel
+Compare perceived and realized cost. Test whether free tools, ownership, familiarity, loss exposure, approval risk or separate budgets explain behavior. Also test rational explanations including real migration work and idle capacity. No psychological diagnosis or manufactured scarcity.
+Track qualified exposure → evaluation → approval → purchase → retention with denominator and elapsed time for each observed transition. Do not join anonymous populations. Include channel fees and selling hours. Test whether a user can transfer evidence to the payer without a meeting. Record what cannot be measured ethically. Use voluntary demonstrations, existing aggregate records or a synthetic benchmark when telemetry is unavailable.

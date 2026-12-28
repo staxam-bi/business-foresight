@@ -1,0 +1,10 @@
+# Improving the method
+People and authorized agents can propose changes through a branch or fork and pull request. Keep project-specific profiles, evidence and outcomes outside the repository. Start from the current main branch. Verify the target repository and review the entire staged diff. Use synthetic examples only, including in commit messages.
+
+1. Describe the decision error and a counterexample. Add a regression fixture before changing a rule.
+2. Keep the entry point short. Put an optional industry module in references with its activation condition and fallback for missing inputs. Link it from SKILL.md. Never make one sector's economics universal.
+3. Run python3 -B tests/check.py and exercise the affected scenarios manually in a clean context. Record failures as well as passes. Distinguish model trials from mechanical checks.
+4. Update metadata.version and CHANGELOG.md for a release. Use major for incompatible verdict semantics, minor for compatible capabilities and patch for clarifications or fixes.
+5. Request maintainer review of privacy, evidence, calculations and compatibility. No case collection, remote code, analytics, confidential fixtures or silent changes to existing verdicts. Submit only material you can share under MIT.
+
+Consumers should pin a reviewed commit and retest before upgrading. Changes to local copies do not update upstream. Maintain a private decision log separately.
