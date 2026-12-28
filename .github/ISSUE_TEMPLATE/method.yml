@@ -1,0 +1,48 @@
+name: Report a decision error
+description: Help improve the method with a fictional example only.
+title: "[Method] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public form.** Your GitHub account and text will be visible. Skip this form if you cannot invent a fresh example. Never paste real inputs, outputs, links, attachments, identifying details or private figures.
+  - type: input
+    id: version
+    attributes:
+      label: Skill version or public commit
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did the method fail?
+      options:
+        - Buyer or permission
+        - Price or capacity
+        - Evidence or uncertainty
+        - Scenario or timing
+        - Decision or next test
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Invent a short example
+      placeholder: Two imaginary classes need separate rooms but the estimate counts rent only once.
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: What happened and what should change?
+      description: Summarize the error in your fictional test. Which single change should reverse the conclusion?
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public contribution
+      options:
+        - label: I reviewed the title and text. All examples are invented and I agree they may be adapted into public MIT-licensed tests.
+          required: true
