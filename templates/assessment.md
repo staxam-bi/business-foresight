@@ -15,3 +15,5 @@ Give a causal chain and counterchain, downside economics, key dependencies, sign
 
 ## 5. Next decision
 One low-cost test, responsible role, time and cash caps, sample and rationale, window, measurable advance, stop and inconclusive rules. Record later outcomes privately without overwriting the original forecast.
+
+Where relevant, name the unavailable competitor advantage, the reaction that changes the result, and why the next test beats the runner-up. Keep hypothetical reactions separate from observed behavior.
