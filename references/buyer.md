@@ -24,3 +24,10 @@ Normalize alternatives to one buyer and period. Account for minimum order, annua
 ## Behavior and channel
 Compare perceived and realized cost. Test whether free tools, ownership, familiarity, loss exposure, approval risk or separate budgets explain behavior. Also test rational explanations including real migration work and idle capacity. No psychological diagnosis or manufactured scarcity.
 Track qualified exposure → evaluation → approval → purchase → retention with denominator and elapsed time for each observed transition. Do not join anonymous populations. Include channel fees and selling hours. Test whether a user can transfer evidence to the payer without a meeting. Record what cannot be measured ethically. Use voluntary demonstrations, existing aggregate records or a synthetic benchmark when telemetry is unavailable.
+
+## When interest fails to convert
+Reconstruct one recent choice to switch, stay or abandon. What changed on that date? Which loss did the old method cause, which gain did the new one promise, and what effort or exposure did the switch create? Name the person who benefits and the person who carries the risk. Check whether the payer accepts the proof and can act now. Mark missing motives unknown.
+
+Use a contrast that separates explanations. If staff finish a trial but no order follows, compare an eligible buyer who saw the offer with one who never received it. A missing handoff calls for a different test than a recorded rejection at the quoted price. Avoid attributing differences to price when exposure, timing or authority also changed.
+
+When research is authorized, search separately for the problem in everyday language, existing paid workarounds and reasons people abandoned alternatives. Include negative findings and source coverage. A complaint can identify friction even when a free workaround is good enough.

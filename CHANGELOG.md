@@ -1,4 +1,6 @@
 # Release notes
+## 1.2.0 • 2026-12-28
+Check whether a competitor’s channel is accessible, reconstruct stalled purchases, isolate reactions and select tests by the action they change. Six fictional scenarios. Existing verdicts and quick screen preserved.
 ## 1.1.0 • 2026-12-28
 Adds a quick screen for small additions, comparison of related options, treatment of nearly finished work, a check of who can forbid an offer, reference results before projections and a test of whether the billed unit follows value. Verdict labels and their order are unchanged. Clarifies when a pending permission is WATCH. Includes seven synthetic scenarios.
 ## 1.0.0 • 2026-12-28

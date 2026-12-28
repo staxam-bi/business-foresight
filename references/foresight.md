@@ -12,3 +12,8 @@ Start with the buyer's desired outcome and scarce input. Separate capability, un
 
 ## Discovery mode
 If asked for opportunities, cluster recurring problems across adjacent stages by payer, trigger and distribution. Seek underserved work with a reachable buyer. Generate a narrow offer, an alternative delivery model and an explicit counterexample. Test every candidate by the same gates. Separate future watch items from near-term income. State signals, timing and the cost of preserving the option.
+
+## Stress a reaction, then isolate it
+When a recommendation relies on another party standing still, replay the same decision twice over the same period. Hold initial conditions fixed and change one incentive or event. Trace the first actor's response, a second actor's adjustment and the effect on the payer or operator. Show where an assumption enters, what would be observed first and what action would change. If reactions plausibly differ, compare them.
+
+For example, a supplier adds the basic feature for free. A buyer might cancel a separate subscription, or wider adoption might create more paid exception work. Check whether exception volume times contribution covers the lost margin and extra capacity cost. Identify an observable sign such as a funded exception order. Keep simulated people, votes, interviews and model consensus out of evidence counts. Even unanimous simulated demand contributes zero observed buyers.
