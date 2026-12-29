@@ -9,7 +9,7 @@ Answer in one short paragraph each, then stop.
 5. What are the hours to finish and the recurring hours to support it for everyone who receives it?
 6. Can it be withdrawn later without breaking a promise?
 
-No answer to 1 or 3 means VALIDATE with the smallest observation, not a build. A new permission, material spend or a commitment outside normal support moves the decision to a full review. Ordinary support counted in 5 does not by itself.
+Escalate first for a new offer, segment, price, permission, material spend or commitment outside normal support. Otherwise, if no binding veto applies and 1 or 3 is unknown, VALIDATE with the smallest observation. Ordinary support counted in 5 does not by itself.
 
 ## Families of related options
 Judge each option alone first, then the family. A strong member cannot rescue a failed gate in another.
