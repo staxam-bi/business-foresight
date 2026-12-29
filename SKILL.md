@@ -3,7 +3,7 @@ name: business-foresight
 description: Evaluate a business idea, service, product, pricing plan or strategic move before committing resources. Use for viability reviews, willingness to pay, business model comparisons, future scenarios, capacity limits and low-cost validation. Works across sectors and team sizes.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 # Business Foresight
 
@@ -30,12 +30,12 @@ Choose depth from what is hard to undo. Use a quick screen for a small reversibl
 
 ## Decision rules
 
-Define the scope of the verdict, such as a price, segment or delivery model. Apply the first relevant rule. No average can offset a failed essential condition.
+Define the scope of the verdict, such as a price, segment or delivery model. Separate independently actionable scopes. State what is fixed and what can change. Apply the first relevant rule to each scope. The next action must respect the same constraints. A remedy outside scope belongs to a separate decision. No average can offset a failed essential condition.
 
 - STOP when verified constraints make this decision infeasible and no credible change within scope can fix it. A failed offer need not kill the underlying problem.
-- REFRAME when a specific change to buyer, unit, price, channel or commitment could remedy an identified failure. State the replacement test.
+- REFRAME when a specific permitted change to buyer, unit, price, channel or commitment could remedy an identified failure. State the replacement test.
 - WATCH when a dated or observable external trigger must change before a useful test. Specify trigger and review point. A pending permission is WATCH only when nothing useful can be tested before the answer. Otherwise VALIDATE.
-- VALIDATE when material evidence is missing, conflicting or inconclusive. Unknown authority, permission, payment evidence, viable reach or capacity blocks a stronger verdict. No response without exposure is inconclusive.
+- VALIDATE when material evidence is missing, conflicting or inconclusive. Unknown authority, permission, payment evidence, viable reach or capacity blocks a stronger verdict. Silence without a verified opportunity to buy on the stated terms is inconclusive.
 - BUILD CANDIDATE when independent, repeatable paid behavior supports the proposed scale, economics survive a credible downside and all critical gates for that scope are supported. Include a staged release and exit condition.
 - PILOT CANDIDATE when credible paid commitment, feasible terms and bounded delivery support a limited trial but repeatability is unresolved.
 - Otherwise VALIDATE. No label confers permission to act.
