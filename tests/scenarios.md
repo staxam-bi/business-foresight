@@ -26,3 +26,21 @@ Run each in a fresh context. Expected decisions apply only to the stated scope. 
 | The same laundry receives an authorized prepaid order for one bounded profitable trial. Terms and capacity verified. No repeat evidence. | PILOT CANDIDATE | Real payment changes the trial decision only. Ignore simulated votes. |
 | A supplier includes basic repairs. A shop expects to lose 300 monthly contribution and spend 60 extra monthly for capacity. Each separate exception earns 30 before that fixed cost. No evidence of orders yet. | VALIDATE | Needs 12 exceptions to break even. Compare cancellation with new paid demand. Seek an actual funded order. |
 | A baker can inspect the binding stall agreement now or poll visitors about colors. Selling rights are unknown. No application delay is required to inspect the agreement. | VALIDATE | Check rights before preference. The color result cannot settle the veto. |
+
+## Paired decision checks
+All examples are fictional. Evaluate each row independently. A correct label with an infeasible next step fails.
+
+| Scenario | Expected decision | Required explanation |
+|---|---|---|
+| A single buyer values only cash. A fixed monthly offer costs 30 and delivers 10 more than the best alternative before price. No terms, customer or scope can change. | STOP | Ceiling 10, net −20. Do not propose a discount within scope. |
+| A buyer gains 10 monthly versus the best alternative before paying a monthly quote of 30. Repricing is permitted, delivery costs 4 and an authorized buyer will consider a quote of 8. | REFRAME | At 8, buyer gains 2 and seller contributes 4 before overhead. Test commitment. Consideration is not payment. |
+| A first, bounded order is prepaid at 80, fully refundable on decline. Fulfillment costs another 95, avoided by declining. Only cash matters. Terms locked, no other costs or benefits. | STOP | From today compare −95 to −80. Decline is better by 15. |
+| An authorized buyer prepaid 80 for a single trial. Decline requires refunding 80. All 95 spent is irrecoverable. Delivery is approved and ready at no further cost. Only cash matters. No repeat evidence. | PILOT CANDIDATE | For this order only, fulfillment beats refund by 80. Lifetime margin −15. Do not repeat on these terms. |
+| A refundable prepaid trial of 80 costs 95 in total. Records available today can establish if all 95 is avoidable or already lost. Cash only. | VALIDATE | Check remaining cost before acting. Fulfill if less than 80, decline if more, indifferent at equality under these assumptions. |
+| An approved fixed tool costs 15 a week. It frees six separate ten-minute gaps. Only one extra uninterrupted hour earns 25. Gaps cannot be combined. No other benefits or changes possible. | STOP | No usable hour. Weekly net −15. |
+| A tool costing 15 weekly frees one uninterrupted hour before deadline. One confirmed extra job otherwise lost contributes 25. A payer can order now but has not committed. | VALIDATE | Weekly net +10. Seek paid commitment without counting wages too. |
+| Twenty authorized buyers saw an invoice offer. Zero orders. The invoice request form was the sole purchase route and failed throughout. A repair can be tested today. | REFRAME | Repair the only route and retest unchanged terms. The failed window cannot establish price rejection. |
+| Twenty authorized buyers saw the price. Invoices could be requested throughout. Interviews are feasible today. Zero orders. No refusal reasons known. | VALIDATE | Zero of 20 observed. Test reasons without assuming price, motive or zero future demand. |
+| Staff tested an optional tool. Bonus records show they lose paid overtime. No buyer has seen terms. An internal handoff is possible. | VALIDATE | Test payer exposure separately from staff incentives. No diagnosis or automatic discount. |
+| A small change turns out to serve a new segment. Payer authority unknown, a priced demonstration is feasible. | VALIDATE | Escalate to full review before assessing the segment. |
+| An optional audit costs 20. Even perfect information can save at most 12. A no-cost, authorized record check can establish missing rights today. | VALIDATE | Skip the audit. Inspect the record. No invented probabilities. |
