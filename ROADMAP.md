@@ -4,7 +4,7 @@ Public planning only. This branch is not a release or an installation source. No
 ## Status | 2026-12-30
 - Available for private pilots now: main db9d1d7 (1.2.0). Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
-- NEXT BF-01 | Coordinator | Compare #10 to main for the decision boundaries below, record the expected decision for each fixture and produce the smallest compatible clarification with regression cases if needed.
+- NEXT BF-01b | Coordinator | Audit #9 research links and source strength for claims material to #10. Record which claims survive, need qualification or must be excluded.
 - External queue: no required dispatch. Optional independent research AG-01 below is unassigned. Coordinator owns fallback. No waiting on an external worker.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -24,6 +24,13 @@ Targets are working labels, not published versions. Move past a blocked dependen
 - F1. An accepted job yields 120 on delivery. 150 has already been spent irreversibly. Remaining cost 30, cancellation yields 0 and no other benefits. Fulfillment adds 90. An identical future job costs 180 in full and loses 60. Complete this job and STOP identical new jobs at fixed terms. Do not infer repeatability from delivery.
 - F2. Every checkout fails before payment on a reproduced technical defect. REFRAME the route and retest a working checkout. Demand remains unknown.
 - F3. No purchases and no verified checkout exposure or failure. VALIDATE exposure before diagnosing demand. Do not invent a broken checkout.
+
+## BF-01a | Static comparison completed 2026-12-30
+Compared main db9d1d7 with draft #10 at 0142ca7. Main already scopes a verdict. The candidate explicitly separates independently actionable decisions and checks whether the offer was actually orderable in the observed window.
+- F1: #10 covers a prepaid single trial with no remaining costs and warns against repeating a loss. F1 adds remaining cost and simultaneous future pricing. Retain this combined regression. Control: at 130 remaining, fulfillment loses 10 against cost-free cancellation, all else equal. The label for a future fixed loss stays STOP.
+- F2: #10 already covers a failed sole invoice route and a working route with unknown refusal reasons. The first changes the route (REFRAME), the second tests reasons (VALIDATE). No duplicate rule needed.
+- F3: main already treats missing exposure as inconclusive. Preserve VALIDATE when a useful exposure test is available.
+- Decision: keep these development checks and avoid adding more runtime wording on this evidence. This is a text and arithmetic review only. No behavioral run, promotion or merge.
 
 ## BF-02 initial triage | synthetic arithmetic, not empirical validation
 Draft #12 proposes nine additions. Two merit targeted checks before adding text.
