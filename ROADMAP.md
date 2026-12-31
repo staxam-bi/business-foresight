@@ -2,12 +2,13 @@
 Public planning only. This branch is not a release or an installation source. No real user inputs, customer data, transcripts or withheld answers belong here.
 
 ## Status | 2026-12-31
-- Available for private pilots now: main db9d1d7 (1.2.0). Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
+- Available for private pilots now: main 7373620. Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
 - BF-02b completed by Coordinator. Declined a new default step after two fictional comparisons below. Drafts unchanged.
 - BF-03 completed by Coordinator. Declined a redundant rule after the kiosk comparison below.
 - BF-04 completed by Coordinator. Declined a duplicate competition step after the rental desk comparison below.
-- NEXT BF-05 | Coordinator | Trace scarce complements, payer and purchase trigger across cheap, uneven and restricted AI. Include a falsifier and review point. No owner action.
+- BF-05 completed by Coordinator. Verified #13 on main 7373620 and checked demand growth against the outside capacity limit below.
+- NEXT BF-06 | Coordinator | Compare self-serve, service and hybrid cash per constrained hour for two operator sizes. No owner action.
 - AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -133,6 +134,24 @@ Each row starts from baseline before commitment. Figures in parentheses are regr
 **Counterexample and check.** Hold the outage fixed and change only the direct surcharge to 15. Buying at 70 + 15 = 85 beats building by 5. At 20 they tie. Keep scope, season, labor rates, setup and all unaffected routes fixed. Before committing, verify independent activation and the all-in quote while the build slot is open. An inconclusive quote gives no basis to count direct purchase as feasible. With the listing closed and baseline bundle unchanged, retain build at 90. A price cut alone increases the lead without changing the winner. If forced to select one feasible policy before learning the event, minimum maximum regret favors buying (40) under the stated direct terms. Once the event is known, use its row.
 
 Owner: Coordinator. No BF-04 blocker. Isolated evaluation remains parked separately. Next BF-05.
+
+## BF-05 | When cheap AI brings the queue back | Coordinator | 2026-12-31
+
+Verified [merged #13](https://github.com/staxam-bi/business-foresight/pull/13) on main. The [method](https://github.com/staxam-bi/business-foresight/blob/73736203c63c1ceeffffc238e301f8ba8cba1926/references/foresight.md) already separates transferable capacity and demand growth. The [fictional publisher](https://github.com/staxam-bi/business-foresight/blob/73736203c63c1ceeffffc238e301f8ba8cba1926/tests/foresight-capacity.md) holds volume fixed. Decline another method rule. Stress the demand assumption here.
+
+Suppose cheaper production leads editors to accept larger batches. This is a scenario, with no evidence that orders will grow. Additional commitments consume the verification time saved, then exhaust independent reviewer slots. Only accepted volume per imprint changes within each row. Keep Friday delivery, quality, 600 minutes per team, no transfers, independent access, prices and the shared 40-check limit fixed.
+
+| AI access | Internal capacity A / B | Shortfall at 120 each | Shortfall at 180 each | Outside checks / still late at 180 | Buyer outlay including penalties at 180 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Both | 150 / 150 | 0 | 60 | 40 / 20 | 220 |
+| A only | 150 / 100 | 20 | 110 | 40 / 70 | 470 |
+| Neither | 100 / 100 | 40 | 160 | 40 / 120 | 720 |
+
+Capacity = 600 divided by 4 or 6 minutes. Sum positive gaps by team. Cover up to 40 at 3 each and pay 5 per remaining delay. With both enabled, 180/120 × 4/6 = 1, so the larger batch restores the original manual workload of 12 hours per team. Outside cover costs 120 plus 20 × 5 in penalties versus 60 × 5 without cover. All three high-volume cases save 80 and contribute 40 × (3 − 2) = 40 to the seller if ordered. Larger queues beyond the cap add no seller contribution.
+
+**Decision boundary.** With both enabled, 150 each still needs no purchase. At 151 each, two checks save 4 total. At 170 each the last external slot fills. Above 170, even a full order cannot guarantee Friday completion. At Wednesday staffing review, verify signed batch counts, permissions and remaining slots with the production director. Seek a funded order only for avoidable delays and state the residual queue. If both teams can absorb all commitments, drop the offer for this deadline. Extra generated drafts alone leave the original decision unchanged. No observed sale or isolated run.
+
+Owner: Coordinator. No BF-05 blocker. Next BF-06.
 
 ## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
