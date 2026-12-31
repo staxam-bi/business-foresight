@@ -6,7 +6,8 @@ Public planning only. This branch is not a release or an installation source. No
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
 - BF-02b completed by Coordinator. Declined a new default step after two fictional comparisons below. Drafts unchanged.
 - BF-03 completed by Coordinator. Declined a redundant rule after the kiosk comparison below.
-- NEXT BF-04 | Coordinator | Compare build, buy, defer and a bundle. Stress copying, a price cut and distribution loss separately. Check a feasible fallback. No owner action.
+- BF-04 completed by Coordinator. Declined a duplicate competition step after the rental desk comparison below.
+- NEXT BF-05 | Coordinator | Trace scarce complements, payer and purchase trigger across cheap, uneven and restricted AI. Include a falsifier and review point. No owner action.
 - AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -108,6 +109,30 @@ The lost day costs 20 only on a suitable site. It is already in the nine days. B
 - **Inconclusive.** Suppose a fraction q in either state returns no reading and all readings otherwise classify correctly. Pay C once regardless. On no reading compare 180p − 100 with zero on day two, with no repeat. At the crossover defer on no reading, so the advantage is 40(1 − q) − 35. At q = 1/8 the advantage vanishes. With unknown reliability, check past no-read records before paying. A state-dependent failure rate would require revising the no-reading branch.
 
 Hold daily margins, site states, horizon, fee, total hours and result timing fixed across schedules. No extra wage charge for the same hours. The one-day delay and the cash cost of rescheduling are distinct. Independent behavioral evaluation remains parked for lack of an isolated runner. BF-04 can proceed independently.
+
+## BF-04 | When does a direct route stop paying? | Coordinator | 2026-12-31
+
+**Completed. Decline a new method step.** Current [buyer comparison](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/references/buyer.md#L22), [competitive reactions and regret](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/references/foresight.md#L10-L11) and [platform fallback](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/references/models.md#L19) cover the decision. [R01 pair 09](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/research/R01.md#L23) varies bundle price for equal outcomes. Here bundle price stays fixed and the remaining work changes. [Draft #11](https://github.com/staxam-bi/business-foresight/blob/1d7cd99f7ea1cf07603c8f8447de421ed8a1ab64/references/perspectives.md#L3-L7) already explores observable reactions. No draft dependency, new PR or behavioral claim.
+
+### Fictional costume rental desk
+
+One season, one desk, identical completed return checks. Minimize incremental cash outlay. Deferring automation costs 180 in temporary labor. An internal scanner costs 90 all in. A specialist sold through a marketplace costs 50 plus 20 for setup. The existing platform includes a basic scanner at zero incremental fee but leaves 120 of manual exception work. Assume all routes meet the deadline, have sufficient capacity and permission, and leave no residual value. No sunk subscription fee enters the comparison.
+
+Each row starts from baseline before commitment. Figures in parentheses are regret = cost less the row minimum. No probabilities assigned.
+
+| Single event | Build | Buy specialist¹ | Defer | Bundle | Lowest cost |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Baseline | 90 (20) | 70 (0) | 180 (110) | 120 (50) | Buy |
+| Platform copies exception matching, residual labor falls to 30 | 90 (60) | 70 (40) | 180 (150) | 30 (0) | Bundle |
+| Specialist cuts fee from 50 to 25 | 90 (45) | 45 (0) | 180 (135) | 120 (75) | Buy |
+| Marketplace stops new orders | 90 (0) | 95 (5) | 180 (90) | 120 (30) | Build |
+| Maximum regret | 60 | 40 | 150 | 75 | |
+
+¹ The fictional specialist also has a signed direct quote with independent activation, identical support, approved purchasing terms and a reserved setup slot. Direct procurement adds 25 only when the listing closes. The listing itself is unavailable in that row. If activation also depends on the marketplace, remove direct purchase entirely. The fixed buy policy then cannot cover all states.
+
+**Counterexample and check.** Hold the outage fixed and change only the direct surcharge to 15. Buying at 70 + 15 = 85 beats building by 5. At 20 they tie. Keep scope, season, labor rates, setup and all unaffected routes fixed. Before committing, verify independent activation and the all-in quote while the build slot is open. An inconclusive quote gives no basis to count direct purchase as feasible. With the listing closed and baseline bundle unchanged, retain build at 90. A price cut alone increases the lead without changing the winner. If forced to select one feasible policy before learning the event, minimum maximum regret favors buying (40) under the stated direct terms. Once the event is known, use its row.
+
+Owner: Coordinator. No BF-04 blocker. Isolated evaluation remains parked separately. Next BF-05.
 
 ## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
