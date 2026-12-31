@@ -5,7 +5,8 @@ Public planning only. This branch is not a release or an installation source. No
 - Available for private pilots now: main db9d1d7 (1.2.0). Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
 - BF-02b completed by Coordinator. Declined a new default step after two fictional comparisons below. Drafts unchanged.
-- NEXT BF-03 | Coordinator | Compare defer, reversible test and investment on one horizon. Bound the value of information after test cost and delay, including an inconclusive outcome. No owner action.
+- BF-03 completed by Coordinator. Declined a redundant rule after the kiosk comparison below.
+- NEXT BF-04 | Coordinator | Compare build, buy, defer and a bundle. Stress copying, a price cut and distribution loss separately. Check a feasible fallback. No owner action.
 - AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -85,6 +86,28 @@ The owner can order a finishing tool at 60 per shift. The crew must agree to ope
 A costume rental was returned late. Wardrobe suspects late packing. Dispatch suspects delayed collection. Before changing suppliers, #10 would compare the existing ready and pickup timestamps with the 16:00 ready deadline and 16:15 collection slot. #11 also starts with that log. Ready at 15:50 and pickup at 16:40 puts the delay after readiness. Change only readiness to 16:30 and the slot was already missed. Check packing first, leaving later delay unresolved. Missing readiness leaves both explanations open. Hold the slot, actual pickup, rental terms and supplier fixed. Neither a changed job title nor a second opinion alters the first check.
 
 **Review boundary.** Reconsider if a fresh comparison finds a feasible observation missed under #10 that changes the action. Independent behavioral comparison remains parked for lack of isolation. No dependency on it for BF-03.
+
+## BF-03 | What can a one-day test buy? | Coordinator | 2026-12-31
+
+**Completed. Decline another method step.** [Main](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/references/validation.md#L7-L11) already asks which decision changes and what happens on an inconclusive result. [Draft #10](https://github.com/staxam-bi/business-foresight/blob/0142ca7ef0525367c3b8ee2b57d3f9454db9392c/references/validation.md#L11) adds a perfect-information screen and a break-even condition. [Draft #9](https://github.com/staxam-bi/business-foresight/blob/0a89f2fe73aefa1f2d9d311c60ab72b75a7ffe9e/research/v13/decision-economics.md#L336-L351) also covers test value. The calculation below checks the comparison against **both** immediate choices. No draft adoption, model evaluation or measured gain.
+
+### Fictional seasonal kiosk
+
+Ten trading days, cash units, no residual value. A nonrefundable 100 fixture earns 20 daily contribution on a suitable site and zero otherwise. All other costs are included. A site check takes day one and costs 35 plus an optional scheduling charge described below. It creates no sales. Assume affordable downside, no permission issues, no other signals and a cash-maximizing operator. Let p range from 0 to 1 for suitability. No estimate is assigned.
+
+| Choice | Suitable | Unsuitable | Conditional mean |
+| --- | ---: | ---: | ---: |
+| Defer through close | 0 | 0 | 0 |
+| Invest now | 10 × 20 − 100 = 100 | −100 | 200p − 100 |
+| Perfect check, invest only if suitable, total check cost C | 9 × 20 − 100 − C = 80 − C | −C | 80p − C |
+
+The lost day costs 20 only on a suitable site. It is already in the nine days. Before paying C the most a check can add is 80p − max(0, 200p − 100). This rises to 40 at p = 1/2 and then falls as 100 − 120p. Comparing only with a possible loss of 100 would miss the ceiling.
+
+- **Split schedule.** Two separate one-hour slots are available before cutoff. The check needs two uninterrupted hours. Moving a booking costs 10, so C = 45. Even perfect results lose at least 5 against the better immediate choice for every p. Skip the check. Defer below 1/2, invest above it, tie at equality. With p unknown, the immediate choice remains unresolved.
+- **Counterexample.** Change only slot adjacency. The same two hours now fit, C = 35. A perfect check strictly wins when 35/80 < p < 65/120. At the crossover p = 1/2 its net advantage is 5. This is a sensitivity point, not a forecast or authorization to spend.
+- **Inconclusive.** Suppose a fraction q in either state returns no reading and all readings otherwise classify correctly. Pay C once regardless. On no reading compare 180p − 100 with zero on day two, with no repeat. At the crossover defer on no reading, so the advantage is 40(1 − q) − 35. At q = 1/8 the advantage vanishes. With unknown reliability, check past no-read records before paying. A state-dependent failure rate would require revising the no-reading branch.
+
+Hold daily margins, site states, horizon, fee, total hours and result timing fixed across schedules. No extra wage charge for the same hours. The one-day delay and the cash cost of rescheduling are distinct. Independent behavioral evaluation remains parked for lack of an isolated runner. BF-04 can proceed independently.
 
 ## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
