@@ -4,7 +4,8 @@ Public planning only. This branch is not a release or an installation source. No
 ## Status | 2026-12-31
 - Available for private pilots now: main db9d1d7 (1.2.0). Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
-- NEXT BF-02b | Coordinator | Compare #11 against #10 on fresh fictional rival explanations. Keep only differences that change the next observable test. No owner action.
+- BF-02b completed by Coordinator. Declined a new default step after two fictional comparisons below. Drafts unchanged.
+- NEXT BF-03 | Coordinator | Compare defer, reversible test and investment on one horizon. Bound the value of information after test cost and delay, including an inconclusive outcome. No owner action.
 - AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -66,6 +67,24 @@ Fictional, 24 months, equal service, undiscounted, no residual value. Replacemen
 [Klarna FY2025 20-F, 26 Feb 2026](https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm), MD&A, Customer service and operations. Expense rose from USD 203m to 207m (+1.97%) while transactions grew 25%. Using the reported rounded growth, (207/203)/1.25 − 1 ≈ −18.4% per transaction. Transactions are not accepted resolutions. Exclude both an AI savings estimate and an inference of worse unit economics from higher spend alone. Missing matched resolution counts, case mix and a comparable non-AI baseline.
 
 Fictional pilot, 100 identical arrivals per arm, same quality check and deadline. Manual resolves all 100 for 500. Automation costs 420 including review plus 5 per failed case rescued by staff. At 10 rescues cost is 470 or 4.70 per resolution. At 20 it is 520 or 5.20. Tie at (500 − 420)/5 = 16 rescues. Hold final acceptance, staffing capacity and price fixed. A dashboard relabeling of deflections changes nothing. Without rescue capacity, check feasibility before comparing costs. Count rescue labor once.
+
+## BF-02b | Rival explanations | Coordinator | 2026-12-31
+
+**Decision.** Decline an additional default step. [Main](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/references/buyer.md#L25-L31) already calls for a contrast. [#10 buyer](https://github.com/staxam-bi/business-foresight/blob/0142ca7ef0525367c3b8ee2b57d3f9454db9392c/references/buyer.md#L28-L35) separates incentives from access and [validation](https://github.com/staxam-bi/business-foresight/blob/0142ca7ef0525367c3b8ee2b57d3f9454db9392c/references/validation.md#L3-L4) already prioritizes the cheapest decision-changing test. [#11](https://github.com/staxam-bi/business-foresight/blob/1d7cd99f7ea1cf07603c8f8447de421ed8a1ab64/references/perspectives.md#L3-L9) makes recording the provisional test and reporting the difference explicit. Keep that comparison for review. Neither example below requires a new rule. These are retrospective manual traces with visible answers, separate from [the six practice cases](https://github.com/staxam-bi/business-foresight/blob/1d7cd99f7ea1cf07603c8f8447de421ed8a1ab64/research/strategic-perspectives.md). No model runs or measured gain.
+
+### Fictional print shop | A different first check
+
+The owner can order a finishing tool at 60 per shift. The crew must agree to operate it. No agreement yet. Two live questions are whether operators lose piece pay and whether the shift can accommodate setup. The owner has the current pay schedule (2 minutes to inspect). A timed setup takes 30 minutes. The posted rate is 0.50 per finished item. The same 200 items move from hand finishing to machine finishing. Only the pay treatment of machine items is unknown.
+
+- Provisional operational test alone would time setup. Under #10, check who loses pay first. Under #11, contrasting owner savings with crew control leads to the same schedule check. It can rule out a specific pay loss before a trial. It cannot establish motive.
+- If machine items earn zero, the crew loses 200 × 0.50 = 100 per shift. With 140 of owner savings before tool and compensation, protecting earnings leaves 140 − 60 − 100 = −20. Assume full protection required and terms fixed. Stop this offer even if setup fits.
+- Change only machine eligibility to full piece credit. Loss is zero and headroom is 80. Now time setup against the available 15-minute production window. A fit permits seeking agreement, never implies it. If the schedule is ambiguous, establish the applicable rate before spending on timing. Hold volume, quality, authority and non-pay savings fixed.
+
+### Fictional theatre | Different explanations, identical observation
+
+A costume rental was returned late. Wardrobe suspects late packing. Dispatch suspects delayed collection. Before changing suppliers, #10 would compare the existing ready and pickup timestamps with the 16:00 ready deadline and 16:15 collection slot. #11 also starts with that log. Ready at 15:50 and pickup at 16:40 puts the delay after readiness. Change only readiness to 16:30 and the slot was already missed. Check packing first, leaving later delay unresolved. Missing readiness leaves both explanations open. Hold the slot, actual pickup, rental terms and supplier fixed. Neither a changed job title nor a second opinion alters the first check.
+
+**Review boundary.** Reconsider if a fresh comparison finds a feasible observation missed under #10 that changes the action. Independent behavioral comparison remains parked for lack of isolation. No dependency on it for BF-03.
 
 ## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
