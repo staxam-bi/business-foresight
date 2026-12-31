@@ -4,8 +4,8 @@ Public planning only. This branch is not a release or an installation source. No
 ## Status | 2026-12-31
 - Available for private pilots now: main db9d1d7 (1.2.0). Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
-- NEXT BF-02a | Coordinator | Challenge #12 P-01 and P-07 against public primary evidence and existing #10 checks. Record exclusions and only decision-changing gaps. Then assess #11 separately.
-- External queue: no required dispatch. Optional independent research AG-01 below is unassigned. Coordinator owns fallback. No waiting on an external worker.
+- NEXT BF-02b | Coordinator | Compare #11 against #10 on fresh fictional rival explanations. Keep only differences that change the next observable test. No owner action.
+- AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
 
@@ -51,7 +51,23 @@ Draft #12 proposes nine additions. Two merit targeted checks before adding text.
 - P-07. At equal volume and quality, 100 accepted cases used to cost 500. Automation costs 100 plus 250 review and 200 exception handling, or 5.50 per accepted case versus 5.00. With exceptions at 100 the result flips to 4.50. Check for double counting. A change in aggregate spend alone cannot establish a causal effect or unit savings.
 - These examples have visible answers. Never score them as blind holdouts.
 
-## Optional AG-01 | research only
+## BF-02a | Source challenge completed by Coordinator | 2026-12-31
+
+Compared [main economics](https://github.com/staxam-bi/business-foresight/blob/db9d1d7afb362882824a2e977648b5e9e19bae7c/references/economics.md#L17-L20), [#10 buyer](https://github.com/staxam-bi/business-foresight/blob/0142ca7ef0525367c3b8ee2b57d3f9454db9392c/references/buyer.md#L22-L31) and [#10 economics](https://github.com/staxam-bi/business-foresight/blob/0142ca7ef0525367c3b8ee2b57d3f9454db9392c/references/economics.md#L24-L27). Keep the common horizon, switching costs counted once and accepted throughput. Decline both proposed insertions for now. Retain the following development cases for BF-03. These are manual comparisons with visible answers. No independent runner or agent result.
+
+### [P-01](https://github.com/staxam-bi/business-foresight/blob/c232ba47a6a4db6f67c43379e223022918a1caab/research/dmi01/proposed-method-improvements.md#L32) | What would the incumbent cost after the same cleanup?
+
+[Dropbox S-1, 23 Feb 2018](https://www.sec.gov/Archives/edgar/data/1467623/000119312518055809/d451946ds1.htm), MD&A, Infrastructure Optimization and Cost of Revenue. In USD millions, the 2016 infrastructure expense decrease was 92.5 − 53.0 = 39.5 versus 2015. The 2017 decrease was 35.1 versus 2016. Adding them yields 74.6, the endpoint difference in annual expense, not cumulative cash saved over two years. The program included both migration and inactive-account cleanup. Exclude a migration-only return or avoided renewal estimate without a comparable incumbent quote.
+
+Fictional, 24 months, equal service, undiscounted, no residual value. Replacement costs 6k transition including overlap + 2 × 8k upkeep = 22k. Against a firm 24k renewal it saves 2k. Change only the available renewal quote to 20k after the same cleanup and staying saves 2k. Break-even is 22k. Cleanup common to both cancels. An unverified discount changes neither the firm quote nor the recommendation. Obtain the comparable quote before committing if the range straddles 22k.
+
+### [P-07](https://github.com/staxam-bi/business-foresight/blob/c232ba47a6a4db6f67c43379e223022918a1caab/research/dmi01/proposed-method-improvements.md#L179) | Which outputs passed review?
+
+[Klarna FY2025 20-F, 26 Feb 2026](https://www.sec.gov/Archives/edgar/data/2003292/000200329226000007/klar-20251231.htm), MD&A, Customer service and operations. Expense rose from USD 203m to 207m (+1.97%) while transactions grew 25%. Using the reported rounded growth, (207/203)/1.25 − 1 ≈ −18.4% per transaction. Transactions are not accepted resolutions. Exclude both an AI savings estimate and an inference of worse unit economics from higher spend alone. Missing matched resolution counts, case mix and a comparable non-AI baseline.
+
+Fictional pilot, 100 identical arrivals per arm, same quality check and deadline. Manual resolves all 100 for 500. Automation costs 420 including review plus 5 per failed case rescued by staff. At 10 rescues cost is 470 or 4.70 per resolution. At 20 it is 520 or 5.20. Tie at (500 − 420)/5 = 16 rescues. Hold final acceptance, staffing capacity and price fixed. A dashboard relabeling of deflections changes nothing. Without rescue capacity, check feasibility before comparing costs. Count rescue labor once.
+
+## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
 
 ## Completion rule
