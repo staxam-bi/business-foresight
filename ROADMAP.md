@@ -9,7 +9,7 @@ Public planning only. This branch is not a release or an installation source. No
 - BF-04 completed by Coordinator. Declined a duplicate competition step after the rental desk comparison below.
 - BF-05 completed by Coordinator. Verified #13 on main 7373620 and checked demand growth against the outside capacity limit below.
 - BF-06 completed by Coordinator. Four-venue comparison below supports keeping current pricing and capacity checks.
-- NEXT BF-07 | Coordinator | Integrated fictional regression review against released baseline and recommendation. No owner action.
+- COMPLETE BF-01–BF-07 | Coordinator | Integrated review below. Keep 1.2.0 as baseline and hold a broader release. No owner action. No scheduled deliverable remains on unchanged evidence.
 - AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -175,6 +175,38 @@ Cash = 4 × (price − v) − F. Hours = week one + week two. Each seller column
 **Price test.** At 10 per volunteer, 12 volunteers equal the 120 template fee per venue. At 20 the buyer pays 200 for the same rota. Hold rights and support fixed. Ask the budget holder for a funded four-venue booking at the chosen scope (880 hybrid or 1,200 service), confirm who completes the work and check support time on a rehearsal before committing. A preference or volunteer count supplies no paid evidence. If the buyer declines, drop the assumed sale and count incurred acquisition costs. No measured demand or model run.
 
 Owner: Coordinator. No BF-06 blocker. Next BF-07, with isolated behavior still unverified.
+
+## BF-07 | Integrated regression review | Coordinator | 2027-01-01
+
+**Recommendation. Keep 1.2.0 as the baseline. Hold a broader release.** Retain the focused capacity clarification on main. Decline another default step or duplicate PR. The first example shows why transfer can change both parties' decisions. The second supports reviewing #10 separately. Neither establishes a behavioral gain.
+
+Compared the [1.2.0 merge](https://github.com/staxam-bi/business-foresight/commit/5513de16ddc0da413d327d1f831346b82c6d3a35) with [main](https://github.com/staxam-bi/business-foresight/commit/73736203c63c1ceeffffc238e301f8ba8cba1926). Identical blobs for SKILL.md, the assessment template and the buyer, economics, validation, models and increments references preserve the written verdict order, quick screen and privacy rules. The foresight reference grew from 520 to 564 whitespace-separated words. [#13](https://github.com/staxam-bi/business-foresight/pull/13) makes transfer feasibility and cost explicit. Its publisher fixture already covers unequal access. Here the additional question is whether any mutually viable price survives. All facts below are invented. Results are hand calculations and expected decisions.
+
+### Nursery grading | Can both sides accept the same fee?
+
+One week, two sites, 60 trays each, 5 staff hours each. Manual grading takes 6 minutes per tray, assisted grading 4 including checks. Equal quality, no overtime. Each missed tray costs 9 cash units. Cheap access at both sites uses 4 hours each. No gap. Restricted access at both uses 6 each. Twenty trays miss the deadline. Uneven access uses 4 and 6. The spare hour covers ten manual checks only if staff can transfer in time. The combined ten hours alone cannot settle this.
+
+A contractor can grade one block of ten on time. Cash costs are 20 for booking and 2 × 10 for handling. Two scarce hours displace 12 each. Minimum fee to match the alternative is 20 + 20 + 24 = 64. At 75 the contractor gains 11 after displaced work. With no transfer the operations manager saves 90 − 75 = 15 against doing nothing. Under restricted access ten trays still miss, so the saving stays 180 − (90 + 75) = 15. With cheap access the fee buys nothing.
+
+**Matched reversal.** In the uneven case change only transfer permission. Timely internal coverage now costs 50 all in. Buyer ceiling falls to 50, below 64. Even discounting to 50 loses 14 for the contractor. STOP the fixed external block in that branch. Cheap and restricted outcomes stay unchanged because neither has both slack and a gap. If permission is unknown, inspect the roster and transfer terms first at zero cash cost. With transfer ruled out, seek one funded booking at 75 before reserving hours. No confirmation means no booking. The 11 surplus bounds additional seller investigation cost for this single sale even if it succeeds. It supplies no probability of purchase.
+
+### Instrument repair | Two decisions in one week
+
+A confirmed one-off repair pays 160 on completion and costs 100 more including time. Cancellation is free and pays zero. Terms and capacity are verified. PILOT CANDIDATE for that job (+60), with no repeatability claim. Separately, three authorized buyers saw the same service price but the sole invoice route rejected every order before submission. A permitted replacement exists. REFRAME the route. If only the logs change to show successful access with no order or reason, VALIDATE the handoff before blaming price. The confirmed job stays +60. A free dummy invoice checks current availability only. If inconclusive, retain the price and seek dated order evidence. Both versions allow scoped decisions. Draft #10 makes the two scopes and historical opportunity explicit. #11 adds no distinct first test here.
+
+### Packing labels | Quick-screen control
+
+A reversible wording change takes one hour at 12, with zero recurring support, new permissions or commitments. Packers already use a legend. No incident or cost saving is documented. VALIDATE under both versions. Observe one shift at no extra cost. With ten identical shifts left, savings must exceed 12 / 10 = 1.2 per shift to justify the hour on cost alone. No observed confusion leaves the legend in place. Neither transfer nor procurement analysis belongs in this answer.
+
+**Length and evidence limits.** Illustrative openings only, counted by whitespace (26, 18 and 13 words). These are authored examples, not measured response lengths.
+
+- VALIDATE the grading offer. Check whether the nursery can move work between sites before quoting. If it can, the current price loses to an internal transfer.
+- REFRAME the booking route. Replay one invoice at the quoted price before discounting. Keep the confirmed repair separate.
+- VALIDATE the label change. Observe the next packing shift before spending an hour.
+
+[Offline checks](https://github.com/staxam-bi/business-foresight/actions/runs/52964986045) succeeded on the main push. Mechanical evidence only. No isolated calls, grading, measured length comparison or private inputs. Public examples have visible answers and cannot serve as hidden holdouts.
+
+**Disposition.** Coordinator complete for BF-01 through BF-07. #9 still has the link and comparison issues recorded above. #12 remains research with limited attribution. #10 and dependent #11 remain drafts. Independent maintainer review stays separate. No owner action. Reopen only for material changes or independent evidence. An isolated runner remains unavailable for behavioral claims. No release, approval or draft edits.
 
 ## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
