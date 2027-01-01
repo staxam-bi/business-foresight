@@ -1,14 +1,15 @@
 # Business Foresight | Delivery board
 Public planning only. This branch is not a release or an installation source. No real user inputs, customer data, transcripts or withheld answers belong here.
 
-## Status | 2026-12-31
+## Status | 2027-01-01
 - Available for private pilots now: main 7373620. Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
 - BF-02b completed by Coordinator. Declined a new default step after two fictional comparisons below. Drafts unchanged.
 - BF-03 completed by Coordinator. Declined a redundant rule after the kiosk comparison below.
 - BF-04 completed by Coordinator. Declined a duplicate competition step after the rental desk comparison below.
 - BF-05 completed by Coordinator. Verified #13 on main 7373620 and checked demand growth against the outside capacity limit below.
-- NEXT BF-06 | Coordinator | Compare self-serve, service and hybrid cash per constrained hour for two operator sizes. No owner action.
+- BF-06 completed by Coordinator. Four-venue comparison below supports keeping current pricing and capacity checks.
+- NEXT BF-07 | Coordinator | Integrated fictional regression review against released baseline and recommendation. No owner action.
 - AG-01 scope covered by Coordinator in BF-02a. No external dispatch required. Causal attribution remains unsupported by the two filings.
 - Review lane: #9 research 0a89f2f, #10 method 0142ca7, #11 perspectives 1d7cd99 based on #10, #12 research c232ba4 are drafts. Check live revisions before relying on these snapshots.
 - Parked: isolated benchmarks without an isolated runner. Never count missing calls as passes or failures.
@@ -152,6 +153,28 @@ Capacity = 600 divided by 4 or 6 minutes. Sum positive gaps by team. Cover up to
 **Decision boundary.** With both enabled, 150 each still needs no purchase. At 151 each, two checks save 4 total. At 170 each the last external slot fills. Above 170, even a full order cannot guarantee Friday completion. At Wednesday staffing review, verify signed batch counts, permissions and remaining slots with the production director. Seek a funded order only for avoidable delays and state the residual queue. If both teams can absorb all commitments, drop the offer for this deadline. Extra generated drafts alone leave the original decision unchanged. No observed sale or isolated run.
 
 Owner: Coordinator. No BF-05 blocker. Next BF-06.
+
+## BF-06 | Which offer fits a four-site booking? | Coordinator | 2027-01-01
+
+**Decision.** Retain the existing method. [Cash and capacity](https://github.com/staxam-bi/business-foresight/blob/73736203c63c1ceeffffc238e301f8ba8cba1926/references/economics.md#L6-L21) already cover failed selling, alternative uses of time, pricing units and later obligations. [Cohort accounting](https://github.com/staxam-bi/business-foresight/blob/73736203c63c1ceeffffc238e301f8ba8cba1926/references/models.md#L12-L15) separates users from accounts. [Draft #10](https://github.com/staxam-bi/business-foresight/blob/0142ca7ef0525367c3b8ee2b57d3f9454db9392c/references/economics.md#L13-L17) also calls out zero slack. A separate monetization checklist would duplicate these checks.
+
+**Fictional comparison.** A festival buyer wants a volunteer rota for all four venues in one booking. Same output, deadline and acceptance criteria. Offer a template, complete one rota per venue with one revision, or supply the template plus a guided setup per venue. Buyer effort differs. Prices are hypotheses in currency units. Assume full collection in week one only if the whole offer sells. No repeat orders. Compare surplus over keeping the time for other work at 30 per specialist hour, with zero incremental surplus for declining.
+
+Both sellers spend 2 specialist hours on unsuccessful pitches and 2 on closing and shared setup. Week one adds 0, 2 or 1 hours per venue respectively. Week two reserves 0.5 support hours per venue, with no further obligations. Solo availability is 8 then 2 hours. The larger firm's specialist has 13 then 3. Incremental campaign and administration cash F is 40 solo or 240 at the firm. Per-venue outflows v exclude specialist time. Other resources are available.
+
+Cash = 4 × (price − v) − F. Hours = week one + week two. Each seller column gives cash / cash per specialist hour / surplus (cash − 30 × hours). Infeasible rows show hypothetical economics only.
+
+| Offer | Price / v per venue | Hours | Solo | Firm |
+| --- | ---: | ---: | ---: | ---: |
+| Self-serve | 120 / 20 | 4 + 2 | 360 / 60 / 180 | 160 / 26.67 / −20 |
+| Fixed service | 300 / 40 | 12 + 2 | 1,000 / 71.43 / 580 (infeasible) | 800 / 57.14 / 380 |
+| Hybrid | 220 / 30 | 8 + 2 | 720 / 72 / 420 | 520 / 52 / 220 |
+
+**Counterexample and controls.** Solo would test hybrid at zero slack. Change only hybrid support to 0.75 hours per venue. Even at 720 / 11 = 65.45 per hour, three support hours exceed two. Test self-serve instead. The firm's hybrid still fits with surplus 520 − 330 = 190. Its service choice stays unchanged. All other offers, acquisition, prices, dates and capacities stay fixed. Separately, holding solo costs and base support fixed but allowing 12 hours in week one makes service preferable on surplus (580 > 420) despite its lower hourly return. Capacity and overhead have distinct effects.
+
+**Price test.** At 10 per volunteer, 12 volunteers equal the 120 template fee per venue. At 20 the buyer pays 200 for the same rota. Hold rights and support fixed. Ask the budget holder for a funded four-venue booking at the chosen scope (880 hybrid or 1,200 service), confirm who completes the work and check support time on a rehearsal before committing. A preference or volunteer count supplies no paid evidence. If the buyer declines, drop the assumed sale and count incurred acquisition costs. No measured demand or model run.
+
+Owner: Coordinator. No BF-06 blocker. Next BF-07, with isolated behavior still unverified.
 
 ## AG-01 | original research brief, closed by coordinator
 Independent challenge to P-01 and P-07. Find one public source per proposal that could reverse the initial conclusion, with URL, date, scope, denominator, missing facts and an independently written fictional counterexample. No private material or paid calls. Report findings separately. No change to the method or existing PRs. Coordinator can complete this task if no worker is available.
