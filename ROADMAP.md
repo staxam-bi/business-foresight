@@ -1,7 +1,19 @@
 # Business Foresight | Delivery board
 Public planning only. This branch is not a release or an installation source. No real user inputs, customer data, transcripts or withheld answers belong here.
 
-## Status | 2027-01-01
+## Phase II | 2027-01-02
+
+Coordinator owns BF-08 through BF-14. Prior phase decisions below remain historical. No release approved. No external worker required.
+
+- BF-08 | Audit completed for this snapshot. [#8](https://github.com/staxam-bi/business-foresight/pull/8) at c4e096f contains 24 distinct variants per alias. All 72 recorded leading labels match the answer prefixes. Unanimity on 23/24 variants measures agreement only. On R01 04A two answers lead with REFRAME despite fixed terms. Two monetizable hours × 24 minus 60 is −12. Three hours give +12. Break-even is 2.5. Keep the fixed offer separate from a hypothetical price change. No private key or full independent grading used. Keep #9 exclusions and corrections from BF-01b. Keep #12 attribution limits from BF-02a. #10 contains relevant scope guidance. #11 is dependent and optional. All five remain drafts at inspection. No draft edits.
+- BF-09 | Support capacity. Recomputed six monthly hours totals 6, 8, 10, 12, 14, 16 against 12 available. A three-month term from inception caps hours at 10. Existing cohort guidance suffices. Add a worked regression only.
+- BF-10 | Feasible matches. Three rooms and three clients allow two matches if two clients can only use the same room. Changing one permission permits three. Count physical slots once. Matchability does not establish payment.
+- BF-11 | Channel displacement. At 30 contribution before a 16 fee, two bookings earn 28 versus 30 direct. Three earn 42. Exempt the direct booking and two earn 44. A fee on existing sales changes the decision. [Reviewed candidate files](https://github.com/staxam-bi/business-foresight/commit/9c1e009d7a085e422ed972ef8a58ba9f7304208b) on delivery/phase2-matching-economics include the conditional method clarification and all three exercises. Independent PR disposition pending.
+- BF-12 | Initial retrospective completed privately. Two related entities, consolidated annual operating result sign, March 31 information cutoff each year using the previous two calendar years. Compare prior sign with repeating the most recent absolute change. Two evaluation periods, both endpoints observed. Selected examples and visible outcomes preclude performance claims. No company packets or outcomes stored here. Replicate outside this sector before generalizing.
+- BF-13 | Static check started. Base 7373620, candidate 9c1e009. Two Markdown files only. Matching example recomputed for both permission sets. Entry point, order of verdicts and privacy language unchanged. No isolated model calls. No behavioral improvement inferred.
+- BF-14 | Interim HOLD for broader release. NEXT coordinator: reconcile the candidate PR and its checks, complete one independent historical contrast outside the original sector, finish static controls and issue the final release disposition. Keep isolation as an explicit evidence gap. No routine owner action.
+
+## Phase I archive | 2027-01-01
 - Available for private pilots now: main 7373620. Record version, decision, assumptions, observable test and reversal criterion privately. Do not turn pilot conversations into public fixtures.
 - Coordinator completed draft inventory and two synthetic design checks below. No model comparison or release claimed.
 - BF-02b completed by Coordinator. Declined a new default step after two fictional comparisons below. Drafts unchanged.
