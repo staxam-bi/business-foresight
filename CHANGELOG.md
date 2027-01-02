@@ -1,4 +1,6 @@
 # Release notes
+## 1.3.0 • Unreleased
+Scope remedies to permitted changes. Check executable offers, payer incentives, switching, usable hours and avoidable costs. Add paired fictional examples. Preserve the six verdicts and offline operation.
 ## 1.2.0 • 2026-12-28
 Check whether a competitor’s channel is accessible, reconstruct stalled purchases, isolate reactions and select tests by the action they change. Six fictional scenarios. Existing verdicts and quick screen preserved.
 ## 1.1.0 • 2026-12-28
